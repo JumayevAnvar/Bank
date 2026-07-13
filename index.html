@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons -->
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<!-- Devicon -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <script src="https://kit.fontawesome.com/aa7454d09f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <div id="dashboard">
+       <div>
+           <div class="toggleMenu" id="toggleMenu">
+             <i class="fa-solid fa-arrow-right icon toggelMenuIcon" id="toggelMenuIcon"></i>
+           </div>
+        <div class="sideNav" id="sideNav">
+            <div id="topNav">
+                 <div id="logo">
+                   <span class="logoPic">F</span>
+                   <h1 class="logoName">AnikBank</h1>
+                 </div>
+                   <p class="navSectionName">Main Menu</p>
+                 <ul class="nav">
+                   <li class="navLink activeNavLink">
+                       <i class="fa-solid fa-gauge icon"></i>
+                       Dashboard
+                   </li>
+                   <li class="navLink">
+                       <i class="fa-solid fa-dollar-sign icon"></i>Transactions
+                   </li>
+                   <li class="navLink">
+                       <i class="fa-solid fa-credit-card icon"></i>
+                       Card Center
+                   </li>
+                   <li class="navLink">
+                       <i class="fa-solid fa-address-book icon"></i>
+                       Contacts
+                   </li>
+                   <li class="navLink">
+                       <i class="fa-solid fa-wallet icon"></i>
+                       E-wallet Center
+                   </li>
+                   <li class="navLink">
+                       <i class="fa-solid fa-chart-simple icon"></i>
+                       Reports
+                   </li>
+                 </ul>
+                   <p class="navSectionName">Others</p>
+                 <ul class="nav">
+                   <li class="navLink">
+                       <i class="fa-solid fa-gear icon"></i>
+                       Settings
+                   </li>
+                   <li class="navLink">
+                       <i class="fa-solid fa-headset icon"></i>
+                       Help Center
+                   </li>
+                 </ul>
+            </div>
+   
+            <div id="bottomNav">
+               <h3 class="copyright">&copy; AnikBank, 2025</h3>
+               <p class="copyDesc">Digital payment platform is a solution for all types of business.</p>
+            </div>
+   
+          </div>
+       </div>
+       <main id="main">
+           <header>
+                <div class="headlineContainer">
+                    <h1 class="headline">Welcome to AnikBank</h1>
+                    <p class="subheadline">
+                        Hi, Anvar. Welcome Back
+                    </p>
+                </div>
+
+                <div class="profileContainer">
+                    <div class="iconContainer moonIcon" id="toggleTheme">
+                        <i class="fa-solid fa-moon" id="toggleThemeIcon"></i>
+                    </div>
+                    <div class="iconContainer">
+                        <i class="fa-solid fa-bell notification"></i>
+                    </div>
+                    <div class="profilePic">
+                           <img src="./img/profile.jpg" alt="">
+                    </div>
+                </div>
+           </header>
+
+           <section class="analytics">
+             <div class="analyticsCard">
+                <h3 class="cardHeader">Debit Card Account</h3>
+                 
+                <div class="debitcardContainer">
+                    <div class="debitcardPic">
+                        <img src="./img/debitcard.png" alt="debit card">
+                    </div>
+
+                    <div class="addDebitCard">
+                        <div class="addbutton">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                        Add Debit Card
+                    </div>
+                </div>
+             </div>
+
+             <div class="analyticsCard totalBalanceCard">
+                <h3 class="cardHeader">Your Total Balance</h3>
+                <h1 class="totalBalance">$20000.00</h1>
+                <p class="earnDate">31 December, 2025 . 10:00PM</p>
+
+                <div class="btnContainer">
+                    <div class="btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        send
+                    </div>
+                    <div class="btn">
+                        <i class="fa-solid fa-circle-plus"></i>
+                        topup
+                    </div>
+                    <div class="btn">
+                        <i class="fa-solid fa-braille"></i>
+                        more
+                    </div>
+                </div>
+             </div>
+
+             <div class="analyticsCard">
+                <h3 class="cardHeader cardHeader1">
+                    <span>Recent Transactions</span>
+                    <span class="filterDate"><i class="fa-solid fa-calendar-days"></i> Last 7 Days</span>
+                </h3>
+                
+                <div class="transactionContainer">
+                    <div class="eachTransaction">
+                     <div class="tansactionDesc">
+                         <div class="paymentMethod">
+                          <img src="./img/agrobank.jpg" alt="">
+                         </div>
+                         <div class="paymentStatus">
+                            <h3>agrobank - Received</h3>
+                            <p>
+                                20 December 2025, 04:00 AM
+                            </p>
+                         </div>
+                     </div>
+
+                     <div class="transactionPrice">
+                        <h3 class="earnTransaction">+ $1000.00</h3>
+                     </div>
+                    </div>
+
+                    <div class="eachTransaction">
+                        <div class="tansactionDesc">
+                            <div class="paymentMethod">
+                             <img src="./img/uzumbank.jpg" alt="">
+                            </div>
+                            <div class="paymentStatus">
+                               <h3>uzumbank</h3>
+                               <p>
+                                   1 December 2025, 07:00 AM
+                               </p>
+                            </div>
+                        </div>
+   
+                        <div class="transactionPrice">
+                           <h3 class="reduceTransaction">- $150.00</h3>
+                        </div>
+                       </div>
+
+                       <div class="eachTransaction">
+                        <div class="tansactionDesc">
+                            <div class="paymentMethod">
+                             <img src="./img/transferwise.png" alt="">
+                            </div>
+                            <div class="paymentStatus">
+                               <h3>transferwise - Received</h3>
+                               <p>
+                                   10 July 2025, 01:00 PM
+                               </p>
+                            </div>
+                        </div>
+   
+                        <div class="transactionPrice">
+                           <h3 class="earnTransaction">+ $100.00</h3>
+                        </div>
+                       </div>
+
+                       <div class="eachTransaction">
+                        <div class="tansactionDesc">
+                            <div class="paymentMethod">
+                             <img src="./img/tez.png" alt="">
+                            </div>
+                            <div class="paymentStatus">
+                               <h3>tez Payment</h3>
+                               <p>
+                                   14 July 2025, 08:00 PM
+                               </p>
+                            </div>
+                        </div>
+   
+                        <div class="transactionPrice">
+                           <h3 class="reduceTransaction">- $2000.00</h3>
+                        </div>
+                       </div>
+                </div>
+
+               
+             </div>
+
+             <div class="analyticsCard totalBalanceCard">
+                <h3 class="cardHeader cardHeader1">
+                    <span>Expenses Instead</span>
+                    <span><i class="fa-solid fa-ellipsis"></i></span>
+                </h3>
+
+                <div class="gaugeContainer">
+                    <div class="gaugeBody">
+                        <div class="gaugeProgress"></div>
+                        <div class="guageNumber">
+                            75%<br>
+                            <span class="expenseStatus">Normal Level</span>
+                        </div>
+                    </div>
+                    <div class="totalExpense">Total Exp: 
+                        <span class="totalExpensePrice">$3500.00</span>
+                    </div>
+                </div>
+            </div>
+           </section>
+
+       </main>
+   </div>
+   <!--===== FOOTER =====-->
+<footer class="footer">
+    <p class="footer__title">Anvar</p>
+
+    <div class="footer__social">
+        <a href="https://github.com/JumayevAnvar" target="_blank" class="footer__icon">
+            <i class='bx bxl-github'></i>
+        </a>
+    </div>
+
+    <p class="footer__copy">
+          &#169;  2025 Anvar. All rights reserved
+    </p>
+</footer>
+
+   <script src="./script.js"></script>
+    
+</body>
+</html>
